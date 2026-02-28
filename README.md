@@ -1,0 +1,1 @@
+# estride-blog-automator
